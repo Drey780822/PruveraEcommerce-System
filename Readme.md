@@ -10,10 +10,10 @@ Built to reduce dependency on manual WhatsApp orders, streamline payments, and p
 
 **Pruvéra** was facing operational inefficiencies due to manual order tracking and customer communication. This system enables:
 
-* Customers to browse products and place orders anytime
-* Admin (business owner) to manage products, orders, and notifications efficiently
-* Automated notifications and order tracking for both admin and customers
-* Membership/recruitment tracking for business growth
+- Customers to browse products and place orders anytime
+- Admin (business owner) to manage products, orders, and notifications efficiently
+- Automated notifications and order tracking for both admin and customers
+- Membership/recruitment tracking for business growth
 
 ---
 
@@ -21,23 +21,23 @@ Built to reduce dependency on manual WhatsApp orders, streamline payments, and p
 
 ### 🎯 Customer (Buyer)
 
-* Browse products without login
-* Search, filter, and sort products by price, popularity, or newest
-* Add products to cart and place orders
-* Receive email confirmations and track order status
+- Browse products without login
+- Search, filter, and sort products by price, popularity, or newest
+- Add products to cart and place orders
+- Receive email confirmations and track order status
 
 ### 👑 Admin (Business Owner)
 
-* Secure login with Two-Factor Authentication (2FA)
-* Manage products and categories (Add/Edit/Delete)
-* View and update order statuses (Pending, Processing, Shipped, Delivered, Cancelled)
-* Access sales summary and best-seller analytics
-* Receive real-time order notifications
+- Secure login with Two-Factor Authentication (2FA)
+- Manage products and categories (Add/Edit/Delete)
+- View and update order statuses (Pending, Processing, Shipped, Delivered, Cancelled)
+- Access sales summary and best-seller analytics
+- Receive real-time order notifications
 
 ### 📈 Membership/Recruitment
 
-* Register new members/recruits/partners
-* Track recruitment relationships and performance
+- Register new members/recruits/partners
+- Track recruitment relationships and performance
 
 ---
 
@@ -45,36 +45,36 @@ Built to reduce dependency on manual WhatsApp orders, streamline payments, and p
 
 ### Customer Side
 
-* Guest browsing of products
-* Product details (price, size, scent/ingredients, images)
-* Add to cart and place orders
-* Order tracking via reference number
+- Guest browsing of products
+- Product details (price, size, scent/ingredients, images)
+- Add to cart and place orders
+- Order tracking via reference number
 
 ### Admin Side
 
-* CRUD operations for products and categories
-* Order management dashboard
-* Real-time notifications on new orders
-* Sales analytics and reporting
-* Secure authentication with 2FA
+- CRUD operations for products and categories
+- Order management dashboard
+- Real-time notifications on new orders
+- Sales analytics and reporting
+- Secure authentication with 2FA
 
 ### Business Growth
 
-* Membership and recruitment tracking
-* Admin dashboard for managing new recruits
+- Membership and recruitment tracking
+- Admin dashboard for managing new recruits
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Layer    | Technology                                       |
-| -------- | ------------------------------------------------ |
-| Frontend | HTML, CSS, JavaScript (mobile-first, responsive) |
-| Backend  | Python (Flask/Django) or Node.js                 |
-| Database | PostgreSQL or MySQL                              |
-| Email    | SMTP Integration                                 |
-| Hosting  | Shared hosting / Cloud hosting with SSL          |
-| Security | HTTPS, Input Validation, Password Hashing, 2FA   |
+| Layer    | Technology                                     |
+| -------- | ---------------------------------------------- |
+| Frontend | React (mobile-first, responsive)               |
+| Backend  | Node.js                                        |
+| Database | PostgreSQL                                     |
+| Email    | SMTP Integration                               |
+| Hosting  | Shared hosting / Cloud hosting with SSL        |
+| Security | HTTPS, Input Validation, Password Hashing, 2FA |
 
 ---
 
@@ -90,11 +90,11 @@ The system follows a **three-tier architecture**:
 
 ## 🗄️ Database Entities (Simplified)
 
-* **Products:** id, name, category, price, stock, description, images
-* **Orders:** id, order_number, customer_id, total, status, date
-* **Customers:** id, name, email, phone, address
-* **AdminUsers:** id, name, credentials, 2FA fields
-* **Members:** id, name, contact, recruiter_id
+- **Products:** id, name, category, price, stock, description, images
+- **Orders:** id, order_number, customer_id, total, status, date
+- **Customers:** id, name, email, phone, address
+- **AdminUsers:** id, name, credentials, 2FA fields
+- **Members:** id, name, contact, recruiter_id
 
 ---
 
@@ -108,8 +108,51 @@ git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 
 2. Move the project to your server directory:
 
-* WAMP → `www/`
-* XAMPP → `htdocs/`
+**Use your preferred IDE**
+
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+
+Follow these steps:
+
+```sh
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
+
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
+
+# Step 3: Install the necessary dependencies.
+npm i
+
+# Step 4: Start the development server with auto-reloading and an instant preview.
+npm run dev
+```
+
+**Edit a file directly in GitHub**
+
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
+
+**Use GitHub Codespaces**
+
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
+
+<!-- ## What technologies are used for this project?
+
+This project is built with:
+
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS -->
 
 3. Create database in MySQL/PostgreSQL
 
@@ -119,8 +162,8 @@ git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 
 6. Run the application:
 
-* Start server
-* Open browser: `http://localhost/YOUR_PROJECT_FOLDER`
+- Start server
+- Open browser: `http://localhost/YOUR_PROJECT_FOLDER`
 
 7. Optional: Configure email SMTP for notifications
 
@@ -128,21 +171,21 @@ git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 
 ## 💡 Future Improvements
 
-* Payment gateway integration (PayFast, Stripe, or PayPal)
-* Push notifications for customers
-* Mobile app version
-* Loyalty program & discount coupons
-* Enhanced analytics (sales trends, revenue forecasts)
+- Payment gateway integration (PayFast, Stripe, or PayPal)
+- Push notifications for customers
+- Mobile app version
+- Loyalty program & discount coupons
+- Enhanced analytics (sales trends, revenue forecasts)
 
 ---
 
 ## 🧪 Testing
 
-* Unit testing for functions/modules
-* Integration testing for end-to-end order flow
-* UAT with business owner
-* Security testing (2FA, input validation, role-based access)
-* Mobile responsiveness testing
+- Unit testing for functions/modules
+- Integration testing for end-to-end order flow
+- UAT with business owner
+- Security testing (2FA, input validation, role-based access)
+- Mobile responsiveness testing
 
 ---
 
