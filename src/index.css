@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* pruVÉRA Design System - Luxury Beauty Brand */
+
+@layer base {
+  :root {
+    /* Core Brand Colors - Warm Luxury Palette */
+    --background: 40 33% 98%;
+    --foreground: 30 10% 15%;
+
+    --card: 40 40% 99%;
+    --card-foreground: 30 10% 15%;
+
+    --popover: 40 40% 99%;
+    --popover-foreground: 30 10% 15%;
+
+    /* Primary - Rich Burgundy */
+    --primary: 350 45% 35%;
+    --primary-foreground: 40 33% 98%;
+
+    /* Secondary - Champagne Gold */
+    --secondary: 38 35% 90%;
+    --secondary-foreground: 30 10% 20%;
+
+    /* Muted - Soft Cream */
+    --muted: 40 25% 94%;
+    --muted-foreground: 30 10% 45%;
+
+    /* Accent - Rose Gold */
+    --accent: 15 45% 85%;
+    --accent-foreground: 350 45% 30%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 350 45% 35%;
+
+    --radius: 0.375rem;
+
+    /* Extended Palette */
+    --cream: 40 40% 96%;
+    --champagne: 38 40% 88%;
+    --blush: 15 50% 92%;
+    --burgundy: 350 45% 35%;
+    --burgundy-light: 350 35% 55%;
+    --charcoal: 30 10% 15%;
+    --warm-gray: 30 8% 55%;
+    --gold: 38 55% 55%;
+    --rose-gold: 15 40% 70%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(40 40% 96%) 0%, hsl(15 50% 95%) 50%, hsl(38 40% 92%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(40 40% 99%) 0%, hsl(40 33% 97%) 100%);
+    --gradient-button: linear-gradient(135deg, hsl(350 45% 35%) 0%, hsl(350 50% 40%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(38 55% 55%) 0%, hsl(15 40% 70%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 2px 8px -2px hsl(30 10% 15% / 0.08);
+    --shadow-medium: 0 4px 16px -4px hsl(30 10% 15% / 0.12);
+    --shadow-large: 0 8px 32px -8px hsl(30 10% 15% / 0.16);
+    --shadow-glow: 0 0 40px -10px hsl(350 45% 35% / 0.2);
+
+    /* Sidebar */
+    --sidebar-background: 40 33% 98%;
+    --sidebar-foreground: 30 10% 25%;
+    --sidebar-primary: 350 45% 35%;
+    --sidebar-primary-foreground: 40 33% 98%;
+    --sidebar-accent: 38 35% 92%;
+    --sidebar-accent-foreground: 30 10% 20%;
+    --sidebar-border: 35 20% 90%;
+    --sidebar-ring: 350 45% 35%;
+  }
+
+  .dark {
+    --background: 30 15% 8%;
+    --foreground: 40 25% 95%;
+
+    --card: 30 12% 12%;
+    --card-foreground: 40 25% 95%;
+
+    --popover: 30 12% 12%;
+    --popover-foreground: 40 25% 95%;
+
+    --primary: 350 40% 55%;
+    --primary-foreground: 30 15% 8%;
+
+    --secondary: 30 15% 18%;
+    --secondary-foreground: 40 25% 90%;
+
+    --muted: 30 12% 18%;
+    --muted-foreground: 30 10% 60%;
+
+    --accent: 15 30% 25%;
+    --accent-foreground: 15 45% 80%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 12% 20%;
+    --input: 30 12% 20%;
+    --ring: 350 40% 55%;
+
+    --sidebar-background: 30 15% 10%;
+    --sidebar-foreground: 40 25% 90%;
+    --sidebar-primary: 350 40% 55%;
+    --sidebar-primary-foreground: 30 15% 8%;
+    --sidebar-accent: 30 12% 18%;
+    --sidebar-accent-foreground: 40 25% 90%;
+    --sidebar-border: 30 12% 18%;
+    --sidebar-ring: 350 40% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  /* Hero Section Styles */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+
+  /* Button Variants */
+  .btn-luxury {
+    @apply relative overflow-hidden transition-all duration-300;
+    background: var(--gradient-button);
+  }
+
+  .btn-luxury::before {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: linear-gradient(135deg, hsl(350 50% 40%) 0%, hsl(350 55% 45%) 100%);
+  }
+
+  .btn-luxury:hover::before {
+    @apply opacity-100;
+  }
+
+  /* Text Effects */
+  .text-gradient-gold {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Elegant Shadows */
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-large {
+    box-shadow: var(--shadow-large);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Product Card Hover Effects */
+  .product-card {
+    @apply transition-all duration-500 ease-out;
+  }
+
+  .product-card:hover {
+    @apply -translate-y-1;
+    box-shadow: var(--shadow-large);
+  }
+
+  .product-card:hover .product-image {
+    @apply scale-105;
+  }
+
+  /* Image Container */
+  .product-image-container {
+    @apply overflow-hidden;
+  }
+
+  .product-image {
+    @apply transition-transform duration-700 ease-out;
+  }
+
+  /* Divider */
+  .divider-luxury {
+    @apply relative h-px w-full;
+    background: linear-gradient(90deg, transparent 0%, hsl(var(--border)) 20%, hsl(var(--border)) 80%, transparent 100%);
+  }
+
+  /* Input Focus States */
+  .input-luxury {
+    @apply transition-all duration-300;
+  }
+
+  .input-luxury:focus {
+    box-shadow: 0 0 0 2px hsl(var(--primary) / 0.1);
+  }
+
+  /* Badge Styles */
+  .badge-new {
+    @apply bg-primary text-primary-foreground text-xs font-medium px-2 py-0.5 uppercase tracking-wider;
+  }
+
+  .badge-sale {
+    @apply bg-accent text-accent-foreground text-xs font-medium px-2 py-0.5 uppercase tracking-wider;
+  }
+
+  /* Loading Shimmer */
+  .shimmer {
+    @apply relative overflow-hidden;
+  }
+
+  .shimmer::after {
+    content: '';
+    @apply absolute inset-0;
+    background: linear-gradient(90deg, transparent 0%, hsl(var(--muted) / 0.5) 50%, transparent 100%);
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  /* Fade In Animation */
+  .fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Stagger Children */
+  .stagger-children > * {
+    animation: fadeIn 0.5s ease-out forwards;
+    opacity: 0;
+  }
+
+  .stagger-children > *:nth-child(1) { animation-delay: 0.1s; }
+  .stagger-children > *:nth-child(2) { animation-delay: 0.2s; }
+  .stagger-children > *:nth-child(3) { animation-delay: 0.3s; }
+  .stagger-children > *:nth-child(4) { animation-delay: 0.4s; }
+  .stagger-children > *:nth-child(5) { animation-delay: 0.5s; }
+  .stagger-children > *:nth-child(6) { animation-delay: 0.6s; }
+}
+
+@layer utilities {
+  /* Custom Spacing */
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Typography Utilities */
+  .heading-display {
+    @apply font-serif text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight leading-tight;
+  }
+
+  .heading-section {
+    @apply font-serif text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight;
+  }
+
+  .heading-card {
+    @apply font-serif text-lg md:text-xl font-medium;
+  }
+
+  .body-large {
+    @apply text-lg font-light leading-relaxed;
+  }
+
+  .body-small {
+    @apply text-sm leading-relaxed;
+  }
+
+  .label-caps {
+    @apply text-xs font-medium uppercase tracking-widest;
+  }
+}
